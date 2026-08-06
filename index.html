@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vaquinha de Lorena</title>
+  <meta name="description" content="Campanha para ajudar a Lorena nos primeiros meses da universidade na França. Doe via PIX." />
+
+  <!-- ===== Google Fonts: Cinzel (títulos monumentais) + Inter (corpo) ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Faixa decorativa egípcia (padrão geométrico) no topo -->
+<div class="faixa-egipcia" aria-hidden="true"></div>
+
+<!-- =========================================================
+     1. HERO / TOPO
+     ========================================================= -->
+<header class="hero">
+  <div class="hero__ornamento" aria-hidden="true">
+  <!-- Olho de Hórus (decorativo) -->
+  <svg viewBox="0 0 468.33 285.47" width="140" height="85" role="presentation" focusable="false">
+    <g transform="translate(-21.62964,400.529446) scale(0.1,-0.1)" fill="currentColor" stroke="none">
+      <path d="M2473 4000 c-261 -26 -277 -30 -1681 -473 -124 -39 -182 -63 -201 -81 l-27 -26 10 -92 11 -93 220 -75 c121 -42 333 -115 471 -162 545 -187 868 -269 1219 -309 117 -14 413 -17 535 -6 l85 7 -155 -151 c-755 -735 -1464 -1119 -1938 -1050 -355 52 -533 238 -508 532 14 173 71 272 173 302 l48 14 7 -36 c9 -50 113 -231 169 -294 52 -59 75 -63 174 -31 112 35 133 84 122 278 -6 114 -33 188 -93 255 -177 197 -581 159 -750 -70 -175 -239 -197 -596 -52 -836 262 -433 941 -530 1573 -224 300 145 468 274 1515 1165 145 124 266 224 268 222 1 -2 -24 -93 -57 -202 -174 -584 -207 -913 -130 -1286 40 -193 -28 -246 542 422 l498 583 -129 62 c-253 124 -323 234 -278 437 59 264 237 402 658 509 68 17 125 32 127 35 3 2 -7 17 -21 32 -14 15 -52 64 -86 108 -46 62 -71 85 -102 98 -39 15 -218 60 -725 181 -132 32 -340 86 -463 121 -250 71 -370 99 -519 120 -132 18 -392 25 -510 14z m-83 -540 c30 -115 96 -186 200 -218 66 -20 236 -22 297 -4 136 41 218 162 241 357 4 39 12 69 17 69 16 -2 940 -296 944 -300 8 -7 -303 -152 -426 -198 -614 -231 -1286 -224 -1963 21 -138 50 -423 173 -417 180 3 2 247 82 543 177 l539 173 6 -106 c4 -58 12 -126 19 -151z"/>
+    </g>
+  </svg>
+</div>
+
+  <h1 class="hero__titulo">Vaquinha de Lorena</h1>
+  <p class="hero__frase">
+    Ela atravessou um oceano atrás de um sonho. Agora falta pouco &mdash; e a gente pode
+    caminhar esse pouco junto com ela.
+  </p>
+  <a class="btn btn--principal" href="#doar">Quero ajudar</a>
+</header>
+
+<main>
+
+  <!-- =========================================================
+       2. BARRA DE PROGRESSO DA META
+       ========================================================= -->
+  <section class="secao secao--meta" aria-labelledby="titulo-meta">
+    <h2 id="titulo-meta" class="secao__titulo">A meta da campanha</h2>
+
+    <div class="meta-card">
+      <div class="meta-card__numeros">
+        <div class="meta-num">
+          <span class="meta-num__rotulo">Arrecadado</span>
+          <strong class="meta-num__valor" id="valor-arrecadado">R$ 0</strong>
+        </div>
+        <div class="meta-num meta-num--direita">
+          <span class="meta-num__rotulo">Meta</span>
+          <strong class="meta-num__valor" id="valor-meta">R$ 0</strong>
+        </div>
+      </div>
+
+      <div class="progresso"
+           role="progressbar"
+           id="barra-progresso"
+           aria-valuemin="0"
+           aria-valuemax="100"
+           aria-valuenow="0"
+           aria-label="Progresso da arrecadação">
+        <div class="progresso__preenchimento" id="progresso-preenchimento"></div>
+      </div>
+
+      <p class="meta-card__percentual"><span id="percentual-meta">0%</span> da meta alcançada</p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. HISTÓRIA DA LORENA
+       ========================================================= -->
+  <section class="secao secao--historia" aria-labelledby="titulo-historia">
+    <h2 id="titulo-historia" class="secao__titulo">A história da Lorena</h2>
+
+    <div class="historia">
+      <figure class="historia__foto">
+        <!-- EDITE AQUI: coloque a foto da Lorena em img/lorena.jpg -->
+        <img src="img/lorena.jpg"
+             alt="Retrato da Lorena, sorrindo, de boné, segurando um livro"
+             loading="lazy" />
+      </figure>
+
+      <div class="historia__texto">
+        <!-- TEXTO ORIGINAL - não alterar -->
+        <p>A Lorena sempre sonhou em rodar o mundo, viajar e ser livre.</p>
+
+        <p>Em 2024, aos 21 anos, ela decidiu que aquele seria o ano de transformar esse sonho em plano. E foi exatamente o que fez.</p>
+
+        <p>Aprendeu francês do zero com uma dedicação que impressiona. Trabalhou, se organizou, estudou e correu atrás de cada detalhe até conquistar algo que parecia distante: <strong>tornar-se au pair na França</strong>. Desde dezembro de 2024, ela passou a fazer parte de uma família acolhedora em <strong>Nantes</strong> &mdash; e, quanto mais o mundo se abria para ela, maiores ficavam os seus sonhos.</p>
+
+        <p>Este ano veio mais uma vitória: <strong>a Lorena foi aprovada na Universidade de Angers!</strong> Agora começa um novo capítulo, e com ele um novo desafio. Os primeiros meses são os mais difíceis: é preciso equilibrar a <strong>renovação do visto</strong>, um <strong>emprego de até 20 horas semanais</strong> e o <strong>aluguel de um alojamento</strong>, tudo ao mesmo tempo, enquanto ela ainda está se estabelecendo.</p>
+
+        <p>É por isso que peço a ajuda de vocês. <strong>Cada euro faz diferença</strong>, e toda contribuição, do tamanho que for, chega até ela como um empurrão para seguir em frente.</p>
+
+        <p>A coragem da Lorena é uma inspiração. O mínimo que podemos fazer é ajudar a manter os sonhos dela de pé. Sou grato a cada pessoa que puder contribuir e compartilhar. 💚</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. MOTIVO DA AJUDA (destaque visual, sem texto novo)
+       ========================================================= -->
+  <section class="secao secao--motivos" aria-labelledby="titulo-motivos">
+    <h2 id="titulo-motivos" class="secao__titulo">Para onde vai a ajuda</h2>
+
+    <ul class="cards">
+      <li class="card">
+        <span class="card__icone" aria-hidden="true">
+          <!-- Escaravelho estilizado -->
+          <svg viewBox="0 0 48 48" width="40" height="40" focusable="false" role="presentation">
+            <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+              <ellipse cx="24" cy="26" rx="10" ry="13"/>
+              <circle cx="24" cy="11" r="4.5"/>
+              <path d="M24 15v24M14 18l-8-5M14 26H5M15 33l-8 6M34 18l8-5M34 26h9M33 33l8 6"/>
+            </g>
+          </svg>
+        </span>
+        <h3 class="card__titulo">Renovação do visto</h3>
+      </li>
+
+      <li class="card">
+        <span class="card__icone" aria-hidden="true">
+          <!-- Pirâmide -->
+          <svg viewBox="0 0 48 48" width="40" height="40" focusable="false" role="presentation">
+            <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+              <path d="M24 6 44 40H4z"/>
+              <path d="M24 6v34M24 6 12 40M24 6l12 34"/>
+            </g>
+          </svg>
+        </span>
+        <h3 class="card__titulo">Emprego de até 20h/semana</h3>
+      </li>
+
+      <li class="card">
+        <span class="card__icone" aria-hidden="true">
+          <!-- Ankh / chave da vida -->
+          <svg viewBox="0 0 48 48" width="40" height="40" focusable="false" role="presentation">
+            <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+              <ellipse cx="24" cy="15" rx="9" ry="11"/>
+              <path d="M24 26v16M13 31h22"/>
+            </g>
+          </svg>
+        </span>
+        <h3 class="card__titulo">Aluguel do alojamento</h3>
+      </li>
+    </ul>
+  </section>
+ 
+  <!-- =========================================================
+       6. COMO DOAR (PIX)
+       ========================================================= -->
+  <section class="secao secao--doar" id="doar" aria-labelledby="titulo-doar">
+    <h2 id="titulo-doar" class="secao__titulo">Como doar</h2>
+    <p class="secao__subtitulo">Escolha um valor e gere o seu PIX. Leva menos de um minuto.</p>
+
+    <div class="doacao">
+
+      <!-- Passo 1: escolher valor -->
+      <fieldset class="doacao__passo">
+        <legend class="doacao__legenda">1. Escolha o valor</legend>
+
+        <div class="valores" role="group" aria-label="Valores sugeridos de doação">
+          <!-- EDITE AQUI: valores sugeridos (data-valor em reais) -->
+          <button type="button" class="valor-btn" data-valor="25"  aria-pressed="false">R$ 25</button>
+          <button type="button" class="valor-btn" data-valor="50"  aria-pressed="false">R$ 50</button>
+          <button type="button" class="valor-btn" data-valor="100" aria-pressed="false">R$ 100</button>
+          <button type="button" class="valor-btn" data-valor="200" aria-pressed="false">R$ 200</button>
+        </div>
+
+        <div class="outro-valor">
+          <label for="input-outro-valor">Ou digite outro valor (R$)</label>
+          <input type="text"
+                 id="input-outro-valor"
+                 inputmode="decimal"
+                 autocomplete="off"
+                 placeholder="Ex: 75,50" />
+        </div>
+
+        <p class="erro" id="erro-valor" role="alert" hidden></p>
+      </fieldset>
+
+      <!-- Passo 2: gerar PIX -->
+      <div class="doacao__acao">
+        <button type="button" class="btn btn--principal" id="btn-gerar-pix">Gerar PIX</button>
+        <p class="aviso-seguranca">
+          🔒 Este site <strong>não processa pagamentos</strong> e não pede cartão, senha, CPF
+          ou qualquer dado bancário. O código PIX é montado no seu próprio navegador &mdash;
+          o pagamento acontece 100% dentro do app do seu banco.
+        </p>
+      </div>
+
+      <!-- Passo 3: resultado (QR Code + copia e cola) -->
+      <div class="pix-resultado" id="pix-resultado" hidden tabindex="-1" aria-live="polite">
+        <p class="pix-valor">Você vai doar: <strong id="pix-valor-texto">R$ 0,00</strong></p>
+
+        <div class="pix-qr">
+          <canvas id="pix-qr-canvas" role="img" aria-label="QR Code do PIX com o valor escolhido"></canvas>
+          <p class="pix-qr__fallback" id="pix-qr-fallback" hidden>
+            Não foi possível desenhar o QR Code aqui. Use o código Copia e Cola abaixo.
+          </p>
+        </div>
+
+        <label class="pix-copia__rotulo" for="pix-payload">PIX Copia e Cola</label>
+        <div class="pix-copia">
+          <textarea id="pix-payload" rows="4" readonly spellcheck="false"></textarea>
+          <button type="button" class="btn btn--secundario" id="btn-copiar">Copiar código</button>
+        </div>
+        <p class="pix-copia__status" id="copia-status" role="status"></p>
+
+        <p class="pix-instrucao">
+          Abra o app do seu banco, escolha <strong>PIX &gt; Ler QR Code</strong>
+          (ou <strong>PIX Copia e Cola</strong>), confira o valor e confirme.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. QUEM JÁ AJUDOU
+       Importante: o valor de cada pessoa NUNCA aparece aqui.
+       Só os totais e a distribuição por faixa (sem nome nenhum junto).
+       ========================================================= -->
+  <section class="secao secao--grafico" aria-labelledby="titulo-grafico">
+    <h2 id="titulo-grafico" class="secao__titulo">Quem já ajudou</h2>
+
+    <div class="grafico-resumo">
+      <div class="grafico-resumo__item">
+        <strong id="total-doadores">0</strong>
+        <span>doações</span>
+      </div>
+      <div class="grafico-resumo__item">
+        <strong id="total-doado">R$ 0</strong>
+        <span>arrecadados nesta lista</span>
+      </div>
+    </div>
+
+    <!-- Mural de agradecimento: só os nomes, sem valores -->
+    <h3 class="mural__titulo">Obrigado a quem já contribuiu</h3>
+    <ul class="mural" id="mural-doadores"></ul>
+    <p class="mural__nota">
+      Por respeito a quem doou, os valores individuais não são divulgados.
+    </p>
+
+    <!-- Gráfico anônimo: quantas doações caíram em cada faixa de valor.
+         Nenhum nome é associado a nenhuma faixa. -->
+    <h3 class="grafico__titulo" id="titulo-faixas">Como as doações se distribuíram</h3>
+    <div class="grafico-caixa" id="caixa-grafico">
+      <canvas id="grafico-doacoes"
+              aria-label="Gráfico de barras com a quantidade de doações em cada faixa de valor"
+              role="img"></canvas>
+    </div>
+
+    <!-- Tabela equivalente para leitores de tela e caso o Chart.js não carregue -->
+    <details class="grafico-tabela" id="detalhes-faixas">
+      <summary>Ver a distribuição em texto</summary>
+      <table>
+        <caption>Quantidade de doações por faixa de valor</caption>
+        <thead>
+          <tr><th scope="col">Faixa</th><th scope="col">Doações</th></tr>
+        </thead>
+        <tbody id="tabela-doacoes"></tbody>
+      </table>
+    </details>
+  </section>
+
+</main>
+
+<!-- =========================================================
+     8. RODAPÉ
+     ========================================================= -->
+<footer class="rodape">
+  <div class="faixa-egipcia" aria-hidden="true"></div>
+  <p class="rodape__agradecimento">
+    Obrigado por chegar até aqui. Cada contribuição, do tamanho que for, ajuda a manter
+    os sonhos da Lorena de pé. 💚
+  </p>
+  <p class="rodape__nota">
+    Página estática, sem cadastro e sem cookies de rastreamento. Nenhum dado seu é coletado,
+    armazenado ou enviado para lugar nenhum: o código PIX é gerado no seu navegador e o
+    pagamento é feito diretamente no app do seu banco.
+  </p>
+</footer>
+
+<!-- ===== Bibliotecas via CDN (sem build, sem npm) =====
+     Atenção: use a versão 1.5.1 do qrcode. A 1.5.3 não publica a pasta build/
+     no pacote npm, então o caminho .../qrcode@1.5.3/build/qrcode.min.js dá 404
+     e o QR Code nunca aparece. O arquivo abaixo já vem minificado e expõe
+     o objeto global QRCode (com QRCode.toCanvas). -->
+<script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.1/build/qrcode.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
