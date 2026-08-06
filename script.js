@@ -69,7 +69,6 @@ const PIX_TXID   = "***";           // sem identificador específico
 */
 const DOACOES = [
   { nome: "Caio",      valor: 2000 },
-  { nome: "Thereza",    valor: 250 },
   { nome: "Maria G",  valor: 100  },
   { nome: "Thiago Cortes",    valor: 300 },
   { nome: "Guilherme Iecker",    valor: 100 },
@@ -78,7 +77,9 @@ const DOACOES = [
   { nome: "Priscila Soares", valor: 60 },
   { nome: "Gabriel Furiati", valor: 25 },
   { nome: "Fernando Alvez", valor: 100 },
-  { nome: "Murilo Augusto ", valor: 100 }
+  { nome: "Murilo Augusto ", valor: 100 },
+  { nome: "Rodrigo Matos", valor: 500 },
+  { nome: "Larissa ", valor: 50 }
 ];
 
 /* --- Faixas do gráfico anônimo ---
