@@ -79,7 +79,11 @@ const DOACOES = [
   { nome: "Fernando Alvez", valor: 100 },
   { nome: "Murilo Augusto ", valor: 100 },
   { nome: "Rodrigo Matos", valor: 500 },
-  { nome: "Larissa ", valor: 50 }
+  { nome: "Larissa ", valor: 50 },
+  { nome: "Erlon", valor: 1000 },
+  { nome: "Sandra", valor: 1000 },
+  { nome: "Mariana Zampier", valor: 100 },
+  { nome: "Noeli", valor: 800 }
 ];
 
 /* --- Faixas do gráfico anônimo ---
